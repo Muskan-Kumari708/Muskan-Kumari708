@@ -27,9 +27,8 @@ I love building real-world projects, learning new technologies and solving probl
 - 🎓 B.Tech Computer Science Engineering student
 - 💼 Full Stack Development Intern at **Dotplush**
 - 🌐 Building web apps with **React.js, Next.js, TypeScript, Node.js, Express.js and MongoDB**
-- 🗄️ Using **Supabase** for database, authentication and storage
 - 🧠 Solved 100+ LeetCode problems and practicing DSA in Java
-- 🌱 Currently learning **Next.js and TypeScript** in more depth
+- 🌱 Currently learning **Next.js, TypeScript and DSA**
 - 🌐 Portfolio: [muskan-flix.vercel.app](https://muskan-flix.vercel.app/)
 - 🎯 Goal: Become a skilled Software Engineer and a good problem solver
 
@@ -64,7 +63,6 @@ I love building real-world projects, learning new technologies and solving probl
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
 ### 🔧 Tools
@@ -74,8 +72,6 @@ I love building real-world projects, learning new technologies and solving probl
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Appwrite-F02E65?style=for-the-badge&logo=appwrite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 </p>
 
 ### 🤖 AI Tools I Use
@@ -96,7 +92,6 @@ I love building real-world projects, learning new technologies and solving probl
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-Practice-FF6F00?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Problem%20Solving-Improving-4CAF50?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </p>
 
 ---

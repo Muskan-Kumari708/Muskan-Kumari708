@@ -29,7 +29,7 @@ I love building real-world projects, learning new technologies and solving probl
 - 🌐 Building web apps with **React.js, Next.js, TypeScript, Node.js, Express.js and MongoDB**
 - 🧠 Solved 100+ LeetCode problems and practicing DSA in Java
 - 🌱 Currently learning **Next.js, TypeScript and DSA**
-- 🌐 Portfolio: [muskan-flix.vercel.app](https://muskan-portfolio-fbf2-40i7qj56s-muskan-bfc3.vercel.app/)
+- 🌐 Portfolio: https://muskan-portfolio-fbf2-40i7qj56s-muskan-bfc3.vercel.app/
 - 🎯 Goal: Become a skilled Software Engineer and a good problem solver
 
 ---

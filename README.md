@@ -7,7 +7,7 @@
 I love building real-world projects, learning new technologies and solving problems.
 
 <p>
-  <a href="https://muskan-flix.vercel.app/">
+  <a href="(https://muskan-portfolio-fbf2-40i7qj56s-muskan-bfc3.vercel.app/)">
     <img src="https://img.shields.io/badge/Portfolio-Visit-ff69b4?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
   <a href="https://github.com/Muskan-Kumari708">
@@ -99,7 +99,7 @@ I love building real-world projects, learning new technologies and solving probl
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://muskan-flix.vercel.app/">
+  <a href="(https://muskan-portfolio-fbf2-40i7qj56s-muskan-bfc3.vercel.app/)">
     <img src="https://img.shields.io/badge/Portfolio-Visit-ff69b4?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
   <a href="https://github.com/Muskan-Kumari708">
